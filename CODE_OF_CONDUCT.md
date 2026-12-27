@@ -12,6 +12,6 @@ We pledge to make participation in this project a harassment-free experience for
 
 ## Enforcement
 
-Report unacceptable behavior to smmartbiz@gmail.com.
+Report unacceptable behavior to opatsay@gmail.com.
 
 This project follows the [Contributor Covenant](https://www.contributor-covenant.org/version/2/1/code_of_conduct/).
