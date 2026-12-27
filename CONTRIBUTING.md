@@ -75,7 +75,7 @@ ci: run unit tests on push to main
 ## Security
 
 - Never commit secrets, keys, or `.env` files
-- Report security issues privately to: smmartbiz@gmail.com
+- Report security issues privately to: opatsay@gmail.com
 
 ## Documentation
 
@@ -86,7 +86,7 @@ ci: run unit tests on push to main
 
 - **Bugs:** open an issue with reproduction steps
 - **Features:** open an issue before implementing large changes
-- **Security:** email smmartbiz@gmail.com privately
+- **Security:** email opatsay@gmail.com privately
 
 ## Code of Conduct
 
