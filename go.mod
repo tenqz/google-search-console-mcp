@@ -3,7 +3,7 @@ module github.com/tenqz/google-search-console-mcp
 go 1.25.0
 
 require (
-	github.com/google/jsonschema-go v0.4.3
+	github.com/google/jsonschema-go v0.4.4
 	github.com/modelcontextprotocol/go-sdk v1.7.0
 	golang.org/x/oauth2 v0.36.0
 )
